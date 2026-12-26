@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Paste your GTM head code here -->
+  <title>Digifyx Tracking Practice</title>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function testEvent(name) {
+      dataLayer.push({event: name});
+      document.getElementById('status').textContent =
+        name + ' triggered successfully';
+    }
+  </script>
+</head>
+<body>
+  <!-- Paste your GTM body code here -->
+
+  <h1>Digifyx Demo Store</h1>
+  <p>Practice only - no real orders or payments.</p>
+  <h2>Wireless Headphones - Rs. 500</h2>
+
+  <button onclick="testEvent('view_product')">
+    View Product
+  </button>
+
+  <button onclick="testEvent('add_to_cart')">
+    Add to Cart
+  </button>
+
+  <button onclick="testEvent('lead_success')">
+    Submit Test Enquiry
+  </button>
+
+  <button onclick="testEvent('begin_checkout')">
+    Start Checkout
+  </button>
+
+  <button onclick="testEvent('purchase_success')">
+    Complete Test Purchase
+  </button>
+
+  <p id="status"></p>
+</body>
+</html>
